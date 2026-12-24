@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Hanken+Grotesk:wght@400..700&display=swap">
-  <link rel="stylesheet" href="/assets/styles.css">
+  <link rel="stylesheet" href="/assets/styles.css?v=2">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -151,9 +151,12 @@
       <h2>Projects</h2>
       <div class="projects">
         <article class="feature">
-          <img src="/assets/img/smoke-dashboard.png" alt="Quality Assurance Dashboard with buttons to run iOS and Android smoke suites and a table of flaky tests" width="1024" height="647" loading="lazy">
           <div><h3>Mobile smoke dashboard</h3><p>A QA dashboard built on Vercel to trigger iOS and Android smoke suites, track flaky tests and speed up triage with centralised run insights.</p>
           <a href="https://medium.com/@muhammedabubakr/build-mobile-smoke-test-dashboard-on-vercel-b3c14954c7ea" target="_blank" rel="noopener">Read the article</a></div>
+          <div class="shots">
+            <figure style="--r:1.735"><a href="/assets/img/dashboard-summary.jpg" target="_blank" rel="noopener"><img src="/assets/img/dashboard-summary.jpg" alt="Summary screen: 85% healthy across all suites, with ring charts for API, web and mobile and seven days of suite runs" width="2000" height="1153" loading="lazy"></a><figcaption>Summary: suite health across API, web and mobile</figcaption></figure>
+            <figure style="--r:2.112"><a href="/assets/img/dashboard-dispatch.jpg" target="_blank" rel="noopener"><img src="/assets/img/dashboard-dispatch.jpg" alt="Dispatch screen: web and mobile releases tracked from dev through staging to regression results, with some names blurred" width="2000" height="947" loading="lazy"></a><figcaption>Dispatch: releases in flight, from dev to regression</figcaption></figure>
+          </div>
         </article>
         <article>
           <img src="/assets/img/reed-ai.jpg" alt="Reed.ai, your hire power" width="900" height="473" loading="lazy">
