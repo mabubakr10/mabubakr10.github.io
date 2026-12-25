@@ -17,3 +17,32 @@ if ("IntersectionObserver" in window) {
 } else {
   metrics.classList.add("in");
 }
+
+// Types and erases each role in turn. The HTML already holds the first one,
+// so the line reads correctly without scripts or with reduced motion.
+const roles = ["a Senior SDET", "a QA Automation Engineer", "an AI-Augmented Quality Engineer"];
+const typed = document.querySelector(".typed");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+let role = 0;
+let length = roles[0].length;
+let erasing = true;
+
+function step() {
+  if (reducedMotion.matches) {
+    typed.textContent = roles[0];
+    return;
+  }
+  length += erasing ? -1 : 1;
+  typed.textContent = roles[role].slice(0, length);
+  let delay = erasing ? 40 : 75;
+  if (erasing && length === 0) {
+    erasing = false;
+    role = (role + 1) % roles.length;
+    delay = 300;
+  } else if (!erasing && length === roles[role].length) {
+    erasing = true;
+    delay = 2000;
+  }
+  setTimeout(step, delay);
+}
+setTimeout(step, 2000);
